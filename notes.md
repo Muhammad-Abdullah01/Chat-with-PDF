@@ -1,0 +1,11 @@
+- There is no index 1 means page 2 which is written in other language.
+- There are lot of spaces in content page between contents.
+- There is 2 pages on one page like on page 3 there are 2 pages in pdf 4 and 5. Also on other pages as well
+- PDF page 2 (index 1) is the Spanish credits page: government officials, copyright text, and ISBN. It has no story content, and all-MiniLM-L6-v2 handles Spanish poorly, so skip it.
+- Decisions: skipped pages and why (cover, Spanish credits, contents, title pages, character labels), spread splitting, 8% bottom crop
+- Fixes: tap-taptap, whitespace normalization
+- Not fixed: line breaks mid-sentence (left for Phase 2), sentences that  cross page boundaries
+- Eval ideas: the contents page lists Snow White at page 12 but it actually starts at 14, which makes a good trap question
+- Final settings and the three fixes (tap-tap- tap, tail-swallow, open-quote merge)
+- The lesson: my fix didn't match because the clipped extraction differs from the full-page    extraction
+- Weaknesses: short chunks at size 50, scene cuts at chunk edges, two endings in one chunk (a good eval question)
