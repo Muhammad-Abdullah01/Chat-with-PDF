@@ -1,0 +1,14 @@
+[
+  {"q": "What was in the basket for Grandma?", "pages": [8], "must_contain": ["bottle of fresh milk"], "type": "factual"},
+  {"q": "What does the Wolf say when Little Red Riding Hood asks about his big eyes?", "pages": [11], "must_contain": ["better to see you with"], "type": "factual"},
+  {"q": "Who saves Grandma and Little Red Riding Hood in the happy ending?", "pages": [12, 13], "must_contain": ["Woodcutter"], "type": "factual"},
+  {"q": "What did Snow White promise to do for the dwarfs?", "pages": [21], "must_contain": ["I can cook and I can wash"], "type": "factual"},
+  {"q": "How did the Queen try to kill Snow White the second time?", "pages": [22, 23], "must_contain": ["red apple"], "type": "factual"},
+  {"q": "Which lines tell the Queen that Snow White is still alive and well?", "pages": [22], "must_contain": ["alive and well"], "type": "mirror-trap"},
+  {"q": "Who wrote one of the traditional endings of Little Red Riding Hood and in what year?", "pages": [28], "must_contain": ["Perrault"], "type": "factual"},
+  {"q": "How does Snow White come back to life?", "pages": [25], "must_contain": ["With a kiss"], "type": "factual"},
+  {"q": "On what page does the Snow White story start?", "pages": [], "must_contain": [], "type": "unanswerable-trap"},
+  {"q": "What is the capital of France?", "pages": [], "must_contain": [], "type": "unanswerable"},
+  {"q": "What are the names of the seven dwarfs?", "pages": [], "must_contain": [], "type": "unanswerable-near-topic"},
+  {"q": "What color is the Wolf's fur?", "pages": [], "must_contain": [], "type": "unanswerable-near-topic"}
+]
