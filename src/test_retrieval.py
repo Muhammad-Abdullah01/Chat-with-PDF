@@ -1,5 +1,6 @@
 import json
 from pathlib import Path
+import sys
 
 from retrieve import retrieve
 
@@ -17,8 +18,8 @@ def first_correct_rank(hits, needles):
             return rank
     return None
 
-
-for collection in ["chunks_100_30", "chunks_100_30_ctx"]:
+collections = sys.argv[1:] or ["chunks_100_30", "chunks_100_30_ctx"]
+for collection in collections:
     print(f"\n===== {collection} =====")
     ranks = []
     for item in questions:

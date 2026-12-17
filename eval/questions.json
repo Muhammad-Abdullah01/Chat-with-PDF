@@ -10,5 +10,10 @@
   {"q": "On what page does the Snow White story start?", "pages": [], "must_contain": [], "type": "unanswerable-trap"},
   {"q": "What is the capital of France?", "pages": [], "must_contain": [], "type": "unanswerable"},
   {"q": "What are the names of the seven dwarfs?", "pages": [], "must_contain": [], "type": "unanswerable-near-topic"},
-  {"q": "What color is the Wolf's fur?", "pages": [], "must_contain": [], "type": "unanswerable-near-topic"}
+  {"q": "What color is the Wolf's fur?", "pages": [], "must_contain": [], "type": "unanswerable-near-topic"},
+  {"q": "What is the name of the Queen in Snow White?", "pages": [], "must_contain": [], "type": "unanswerable-near-topic"},
+  {"q": "Tell me the all story names?", "pages": [], "must_contain": [], "type": "unanswerable-near-topic"},
+  {"q": "When was Snow White was thirsty?", "pages":[], "must_contain":[], "type":"factual"},
+  {"q": "When Snow White ask for forgive me Princess?", "pages":[], "must_contain":[], "type":"factual"},
+  {"q": "Tell me about the grandmother of Little Red Riding Hood?", "pages":[], "must_contain":[], "type":"factual"}
 ]
