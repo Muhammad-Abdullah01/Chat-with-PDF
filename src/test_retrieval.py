@@ -38,3 +38,4 @@ for collection in collections:
     for k in KS:
         print(f"Hit@{k}: {sum(1 for r in ranks if r and r <= k)}/{n}")
     print(f"MRR: {sum(1 / r for r in ranks if r) / n:.2f}")
+    

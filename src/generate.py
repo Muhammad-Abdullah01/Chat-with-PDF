@@ -77,3 +77,6 @@ def answer(question: str, k: int = 3, collection: str = "chunks_200_30", min_sco
     text = generate(build_prompt(question, hits))
     cited = sorted({int(n) for n in re.findall(r"\[(\d+)\]", text) if 1 <= int(n) <= len(hits)})
     return {"answer": text, "sources": hits, "cited": cited, "llm_called": True}
+
+
+    

@@ -13,3 +13,4 @@ while True:
     for i, h in enumerate(res["sources"], start=1):
         mark = "  <- cited" if i in res["cited"] else ""
         print(f"  [{i}] pages {h['page_start']}-{h['page_end']}  {h['chunk_id']}  score={h['score']}{mark}")
+
