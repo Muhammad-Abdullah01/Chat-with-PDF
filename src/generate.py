@@ -2,10 +2,13 @@ import os
 import re
 import time
 from pathlib import Path
+import hashlib
+import json
 
 from dotenv import load_dotenv
 from google import genai
 from google.genai import types
+from openai import OpenAI
 
 from retrieve import retrieve
 
@@ -38,24 +41,67 @@ def _get_client():
     return _client
 
 
-def generate(prompt: str, retries: int = 3) -> str:
-    """The only function that talks to the LLM. Swap providers here."""
+PROVIDER = os.getenv("LLM_PROVIDER", "gemini")   # gemini | openrouter | ollama
+CACHE_PATH = ROOT / "eval" / "llm_cache.json"
+
+
+def _cache_load() -> dict:
+    if CACHE_PATH.exists():
+        return json.loads(CACHE_PATH.read_text(encoding="utf-8"))
+    return {}
+
+
+def _cache_key(prompt: str) -> str:
+    raw = f"{PROVIDER}|{MODEL}|{SYSTEM}|{prompt}"
+    return hashlib.sha256(raw.encode("utf-8")).hexdigest()
+
+
+def _call_gemini(prompt: str) -> str:
+    r = _get_client().models.generate_content(
+        model=MODEL,
+        contents=prompt,
+        config=types.GenerateContentConfig(system_instruction=SYSTEM, temperature=0.0),
+    )
+    return (r.text or "").strip()
+
+
+def _call_openai_style(prompt: str) -> str:
+    if PROVIDER == "openrouter":
+        client = OpenAI(base_url="https://openrouter.ai/api/v1", api_key=os.getenv("OPENROUTER_API_KEY"))
+    else:  # ollama
+        client = OpenAI(base_url="http://localhost:11434/v1", api_key="ollama")
+    r = client.chat.completions.create(
+        model=MODEL,
+        messages=[{"role": "system", "content": SYSTEM}, {"role": "user", "content": prompt}],
+        temperature=0,
+    )
+    return (r.choices[0].message.content or "").strip()
+
+
+def generate(prompt: str, retries: int = 4) -> str:
+    """The only function that talks to an LLM. Cached on disk, retried on busy errors."""
+    cache = _cache_load()
+    key = _cache_key(prompt)
+    if key in cache:
+        return cache[key]
+
+    call = _call_gemini if PROVIDER == "gemini" else _call_openai_style
     for attempt in range(retries):
         try:
-            r = _get_client().models.generate_content(
-                model=MODEL,
-                contents=prompt,
-                config=types.GenerateContentConfig(system_instruction=SYSTEM, temperature=0.0),
-            )
-            return (r.text or "").strip()
+            text = call(prompt)
+            break
         except Exception as e:
-            transient = any(code in str(e) for code in ("429", "500", "503"))
+            transient = any(code in str(e) for code in ("429", "500", "502", "503", "504"))
             if not transient or attempt == retries - 1:
                 raise
             wait = 5 * 2 ** attempt
             print(f"[LLM busy: {type(e).__name__}] retrying in {wait}s")
             time.sleep(wait)
 
+    if text:                                   # never cache an empty reply
+        cache[key] = text
+        CACHE_PATH.write_text(json.dumps(cache, ensure_ascii=False, indent=2), encoding="utf-8")
+    return text
 
 def pages_label(h: dict) -> str:
     a, b = h["page_start"], h["page_end"]
