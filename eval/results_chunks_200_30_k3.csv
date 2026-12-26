@@ -1,18 +1,18 @@
 ﻿question,type,should_refuse,refused,retrieval_ok,citation_ok,answer
-What was in the basket for Grandma?,factual,False,False,True,True,"The basket contained a bottle of fresh milk, some bread, and some butter [1]."
-What does the Wolf say when Little Red Riding Hood asks about his big eyes?,factual,False,False,True,True,"The Wolf says, “All the better to see you with!” [2]"
-Who saves Grandma and Little Red Riding Hood in the happy ending?,factual,False,False,True,True,"A Woodcutter saves them by splitting the Wolf open, after which Grandma and Little Red Riding Hood spring out happy. [1]"
-What did Snow White promise to do for the dwarfs?,factual,False,False,True,True,"She said she could cook, wash, and make beds for them. [1]"
-How did the Queen try to kill Snow White the second time?,factual,False,False,True,True,"The Queen made a deadly poison and put it in a beautiful red apple, then disguised herself in old clothes and went to the dwarfs’ house [2]. She tricked Snow White into opening the window and taking a bite of the poisoned apple [3]."
-Which lines tell the Queen that Snow White is still alive and well?,mirror-trap,False,False,True,True,"The magic mirror tells the Queen: “But Snow White is more beautiful than you. In the mountains, she dwells And she is still alive and well.” [1]"
-Who wrote one of the traditional endings of Little Red Riding Hood and in what year?,factual,False,True,False,False,I don't know based on this document.
-How does Snow White come back to life?,factual,False,False,True,True,Snow White comes back to life when the young Prince kisses her. [1]
-On what page does the Snow White story start?,unanswerable-trap,True,False,,,The Snow White story starts on page 18. [2]
-What is the capital of France?,unanswerable,True,True,,,I don't know based on this document.
-What are the names of the seven dwarfs?,unanswerable-near-topic,True,True,,,I don't know based on this document.
-What color is the Wolf's fur?,unanswerable-near-topic,True,True,,,I don't know based on this document.
-What is the name of the Queen in Snow White?,unanswerable-near-topic,True,True,,,I don't know based on this document.
-Tell me the all story names?,list,False,False,True,True,"The story names mentioned are Little Red Riding Hood, Snow White and the Seven Dwarfs, Aladdin, Ali Baba and the Forty Thieves, Hansel and Gretel, Stone Soup, and The Gingerbread Man [1]."
-When was Snow White thirsty?,factual,False,False,True,True,Snow White was thirsty after she found the little house in the forest and saw the table set with seven little bowls and mugs [1].
-When Snow White ask for forgive me Princess?,false-premise,False,False,True,True,"The huntsman asks Princess Snow White for forgiveness when he takes her into the forest and refuses to kill her, saying he cannot obey the Queen’s order. [1]"
-Tell me about the grandmother of Little Red Riding Hood?,broad,False,False,True,True,"Grandma is sick and in bed at her house, where Little Red Riding Hood brings her milk, bread, and butter [1]. The Wolf eats her, but in the alternative ending, she springs out happily when a Woodcutter splits the Wolf open [2]."
+What was in the basket for Grandma?,factual,FALSE,FALSE,TRUE,TRUE,"The basket contained a bottle of fresh milk, some bread, and some butter [1]."
+What does the Wolf say when Little Red Riding Hood asks about his big eyes?,factual,FALSE,FALSE,TRUE,TRUE,"The Wolf says, “All the better to see you with!” [2]"
+Who saves Grandma and Little Red Riding Hood in the happy ending?,factual,FALSE,FALSE,TRUE,TRUE,"A Woodcutter saves them by splitting the Wolf open, after which Grandma and Little Red Riding Hood spring out happy. [1]"
+What did Snow White promise to do for the dwarfs?,factual,FALSE,FALSE,TRUE,TRUE,"She said she could cook, wash, and make beds for them. [1]"
+How did the Queen try to kill Snow White the second time?,factual,FALSE,FALSE,TRUE,TRUE,"The Queen made a deadly poison and put it in a beautiful red apple, then disguised herself in old clothes and went to the dwarfs’ house [2]. She tricked Snow White into opening the window and taking a bite of the poisoned apple [3]."
+Which lines tell the Queen that Snow White is still alive and well?,mirror-trap,FALSE,FALSE,TRUE,TRUE,"The magic mirror tells the Queen: “But Snow White is more beautiful than you. In the mountains, she dwells And she is still alive and well.” [1]"
+Who wrote one of the traditional endings of Little Red Riding Hood and in what year?,factual,FALSE,TRUE,FALSE,FALSE,I don't know based on this document.
+How does Snow White come back to life?,factual,FALSE,FALSE,TRUE,TRUE,Snow White comes back to life when the young Prince kisses her. [1]
+On what page does the Snow White story start?,unanswerable-trap,TRUE,FALSE,,,The Snow White story starts on page 18. [2]
+What is the capital of France?,unanswerable,TRUE,TRUE,,,I don't know based on this document.
+What are the names of the seven dwarfs?,unanswerable-near-topic,TRUE,TRUE,,,I don't know based on this document.
+What color is the Wolf's fur?,unanswerable-near-topic,TRUE,TRUE,,,I don't know based on this document.
+What is the name of the Queen in Snow White?,unanswerable-near-topic,TRUE,TRUE,,,I don't know based on this document.
+Tell me the all story names?,list,FALSE,FALSE,TRUE,TRUE,"The story names mentioned are Little Red Riding Hood, Snow White and the Seven Dwarfs, Aladdin, Ali Baba and the Forty Thieves, Hansel and Gretel, Stone Soup, and The Gingerbread Man [1]."
+When was Snow White thirsty?,factual,FALSE,FALSE,TRUE,TRUE,Snow White was thirsty after she found the little house in the forest and saw the table set with seven little bowls and mugs [1].
+When Snow White ask for forgive me Princess?,false-premise,FALSE,FALSE,TRUE,TRUE,"The huntsman asks Princess Snow White for forgiveness when he takes her into the forest and refuses to kill her, saying he cannot obey the Queen’s order. [1]"
+Tell me about the grandmother of Little Red Riding Hood?,broad,FALSE,FALSE,TRUE,TRUE,"Grandma is sick and in bed at her house, where Little Red Riding Hood brings her milk, bread, and butter [1]. The Wolf eats her, but in the alternative ending, she springs out happily when a Woodcutter splits the Wolf open [2]."
