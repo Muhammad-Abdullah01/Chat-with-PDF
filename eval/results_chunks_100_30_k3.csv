@@ -1,0 +1,18 @@
+﻿question,type,should_refuse,refused,retrieval_ok,citation_ok,answer
+What was in the basket for Grandma?,factual,False,False,True,True,"A bottle of fresh milk, some bread, and some butter were in the basket for Grandma [1]."
+What does the Wolf say when Little Red Riding Hood asks about his big eyes?,factual,False,False,True,True,"The Wolf says, “All the better to see you with!” [1]"
+Who saves Grandma and Little Red Riding Hood in the happy ending?,factual,False,False,True,True,"A Woodcutter saves them by splitting the Wolf open, after which Happy Little Red Riding Hood and happy Grandma spring out [3]."
+What did Snow White promise to do for the dwarfs?,factual,False,False,True,True,"Snow White said she could cook, wash, and make beds for the dwarfs [3]."
+How did the Queen try to kill Snow White the second time?,factual,False,False,True,True,"The Queen made a deadly poison, put it in a beautiful red apple, disguised herself in old clothes, and went to the little house in the mountains to kill Snow White. [2]"
+Which lines tell the Queen that Snow White is still alive and well?,mirror-trap,False,False,True,True,"The mirror tells the Queen: “In the mountains, she dwells And she is still alive and well.” [1]"
+Who wrote one of the traditional endings of Little Red Riding Hood and in what year?,factual,False,True,False,False,I don't know based on this document.
+How does Snow White come back to life?,factual,False,True,False,False,I don't know based on this document.
+On what page does the Snow White story start?,unanswerable-trap,True,True,,,I don't know based on this document.
+What is the capital of France?,unanswerable,True,True,,,I don't know based on this document.
+What are the names of the seven dwarfs?,unanswerable-near-topic,True,True,,,I don't know based on this document.
+What color is the Wolf's fur?,unanswerable-near-topic,True,True,,,I don't know based on this document.
+What is the name of the Queen in Snow White?,unanswerable-near-topic,True,True,,,I don't know based on this document.
+Tell me the all story names?,list,False,False,True,True,"The stories mentioned are Aladdin, Ali Baba and the Forty Thieves, Hansel and Gretel, Stone Soup, and The Gingerbread Man [1]; Little Red Riding Hood and Snow White [2]; and Little Red Riding Hood and Snow White and the Seven Dwarfs [3]."
+When was Snow White thirsty?,factual,False,False,True,True,Snow White was thirsty when she was in the little house in the forest after running away; the text says she was hungry and thirsty there [1][2].
+When Snow White ask for forgive me Princess?,false-premise,False,False,True,True,"It is actually the huntsman who asks Snow White for forgiveness, not Snow White asking the Princess. He says, “Forgive me, my Princess… I have orders from the Queen to kill you! But I can’t do that!” [1]"
+Tell me about the grandmother of Little Red Riding Hood?,broad,False,False,True,True,"Little Red Riding Hood's grandmother is sick and in bed [3]. She lives in a house [3], and when someone knocks on her door, she asks ""Who is this?"" [1]. The context does not provide further details about her."

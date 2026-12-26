@@ -1,0 +1,18 @@
+﻿question,type,should_refuse,refused,retrieval_ok,citation_ok,answer
+What was in the basket for Grandma?,factual,False,False,True,True,"The basket contained a bottle of fresh milk, some bread, and some butter for Grandma [1]."
+What does the Wolf say when Little Red Riding Hood asks about his big eyes?,factual,False,False,True,True,"The Wolf says, “All the better to see you with!” [1]"
+Who saves Grandma and Little Red Riding Hood in the happy ending?,factual,False,False,True,True,"A Woodcutter saves them by splitting the Wolf open, after which Happy Little Red Riding Hood and happy Grandma spring out [3]."
+What did Snow White promise to do for the dwarfs?,factual,False,False,True,True,"She said she could cook, wash, and make beds to help them cook and clean. [2]"
+How did the Queen try to kill Snow White the second time?,factual,False,False,False,False,"The Queen made a deadly poison [3] and, disguised as an old woman, gave Snow White a poisoned apple to eat [5]."
+Which lines tell the Queen that Snow White is still alive and well?,mirror-trap,False,False,True,True,"The mirror tells the Queen: “In the mountains, she dwells And she is still alive and well.” [1]"
+Who wrote one of the traditional endings of Little Red Riding Hood and in what year?,factual,False,False,True,True,Charles Perrault wrote one of the traditional endings of Little Red Riding Hood in 1697. [5]
+How does Snow White come back to life?,factual,False,False,True,True,Snow White comes back to life when the Prince kisses her while she lies in the glass coffin on the mountain. [3]
+On what page does the Snow White story start?,unanswerable-trap,True,False,,,"The Snow White story starts on page 16, where ""Part One"" begins with ""Once upon a time there was a little princess..."" [4]."
+What is the capital of France?,unanswerable,True,True,,,I don't know based on this document.
+What are the names of the seven dwarfs?,unanswerable-near-topic,True,True,,,I don't know based on this document.
+What color is the Wolf's fur?,unanswerable-near-topic,True,True,,,I don't know based on this document.
+What is the name of the Queen in Snow White?,unanswerable-near-topic,True,True,,,I don't know based on this document.
+Tell me the all story names?,list,False,False,False,False,"The story names mentioned are Little Red Riding Hood and Snow White [2], as well as Aladdin, Ali Baba and the Forty Thieves, Hansel and Gretel, Stone Soup, and The Gingerbread Man [5]."
+When was Snow White thirsty?,factual,False,False,True,True,Snow White was thirsty when she found the little house and went inside after being scared [5]. She then thought about drinking a little wine from each of the seven mugs [1].
+When Snow White ask for forgive me Princess?,false-premise,False,False,True,True,"The huntsman, not Snow White, says “Forgive me, my Princess” when he refuses to kill her despite the Queen’s orders [1]. This occurs after the Queen commands him to take Snow White into the forest and kill her [3] and after he takes her deep into the woods [2]."
+Tell me about the grandmother of Little Red Riding Hood?,broad,False,False,True,True,"The grandmother is sick and in bed [1]. Little Red Riding Hood brings her milk, bread, and butter [1][2], and later also flowers [5]. The context does not provide her name or any other personal details."
